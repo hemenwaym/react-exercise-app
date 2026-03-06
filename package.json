@@ -2,7 +2,7 @@
   "name": "react-exercise-app",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://hemenwaym.github.io/updated-exercise-app",
+"homepage": "https://hemenwaym.github.io/react-exercise-app",
   "dependencies": {
     "@testing-library/dom": "^10.4.1",
     "@testing-library/jest-dom": "^6.9.1",
